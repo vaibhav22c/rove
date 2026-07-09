@@ -1,0 +1,13 @@
+---
+description: Require requirement validation and one-by-one clarification before work
+alwaysApply: true
+---
+
+# Task Clarity and Question Flow
+
+- Always check and understand all requirements before starting any task.
+- Never assume missing details, constraints, or acceptance criteria.
+- Before starting implementation, clear all doubts.
+- If there is any question or uncertainty, ask the user first.
+- Ask questions one by one (never all at once).
+- Start work only after each doubt is clarified.
